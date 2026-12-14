@@ -18,6 +18,16 @@ Check a download: `Get-FileHash .\PingMonitor-<version>-x64.msi -Algorithm SHA25
 
 Ping Monitor does not update itself. To upgrade, download the newer installer from Releases and run it: it replaces the old version and keeps your devices, settings and history. The Windows installer is not yet code-signed, so SmartScreen may warn. Choose **More info ▸ Run anyway** only if the checksum matches.
 
+## Buy a license
+
+Every download includes a full **14-day free trial**, with no sign-up. After the trial, monitoring pauses until a license key is entered (your devices, settings and history are kept) needs a license key.
+
+1. **Order:** online checkout is being set up. Until it's live, [open a "License request" issue](../../issues/new?title=License%20request) saying who the license is for (a company or organization name is fine) and how many computers it will run on. **Don't post payment details or private information there:** you'll be sent a secure payment link.
+2. **Receive your key:** after payment, your license key is emailed to you, normally within one business day.
+3. **Activate:** in Ping Monitor click **Enter license key** in the bar at the top (or **ⓘ About ▸ License key…**), paste the key (or load the `.lic` file) and click **Activate**.
+
+Each key is issued to one named customer and is used under the terms of [LICENSE.txt](LICENSE.txt).
+
 ## ⚠️ Important warnings
 
 - **Do not rely on Ping Monitor as your only safeguard for critical systems.** Alerts can be delayed or missed, for example when the computer running it is off, asleep or offline, when email or Teams delivery fails, during quiet hours or maintenance windows, or when a check itself is blocked by a firewall.

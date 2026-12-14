@@ -37,6 +37,13 @@ copyright law.
 6. Termination. This license ends automatically if you breach it. On
    termination you must delete all copies of the Software.
 
+7. Trial and license keys. You may evaluate the Software free of charge for
+   14 days from first use. Continued use after the trial requires a license
+   key purchased from the Owner. Each license key is issued to one named
+   customer and may not be shared, published or transferred without the
+   Owner's written permission. Do not attempt to bypass the trial or the
+   license check.
+
 THIRD-PARTY COMPONENTS
 The Windows installer contains the following open-source components, which
 remain subject to their own licenses (full texts in
