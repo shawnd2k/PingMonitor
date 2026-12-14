@@ -1,0 +1,50 @@
+Ping Monitor
+Copyright (c) 2026 Shawn DuRee. All rights reserved.
+
+PROPRIETARY SOFTWARE LICENSE
+
+This software, including its source code, executable files, installers,
+documentation, user interface design and reports (the "Software"), is the
+intellectual property of Shawn DuRee (the "Owner") and is protected by
+copyright law.
+
+1. Use. The Owner grants you a non-exclusive, non-transferable license to
+   install and use the Software only to monitor devices, networks, websites
+   and services that you own or are explicitly authorized to monitor.
+
+2. Restrictions. Without the Owner's prior written permission you may not:
+   (a) copy, modify, translate or create derivative works of the Software;
+   (b) sell, rent, lease, sublicense, publish or otherwise distribute it;
+   (c) reverse engineer, decompile or disassemble it, except where this
+       restriction is prohibited by applicable law;
+   (d) remove or alter any copyright, author or ownership notice.
+
+3. Ownership. The Software is licensed, not sold. The Owner retains all
+   right, title and interest in it, including all intellectual property
+   rights.
+
+4. Lawful use. You are solely responsible for complying with all laws that
+   apply to network monitoring and scanning. Scanning or monitoring systems
+   without authorization may be illegal.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+   Alerts can be delayed or missed (for example while the computer is off,
+   asleep or disconnected); do not rely on the Software as the only
+   safeguard for critical systems.
+
+6. Termination. This license ends automatically if you breach it. On
+   termination you must delete all copies of the Software.
+
+THIRD-PARTY COMPONENTS
+The Windows installer contains the following open-source components, which
+remain subject to their own licenses (full texts in
+THIRD-PARTY-NOTICES.txt, installed next to the program):
+  - Python runtime and standard library (Python Software Foundation License v2)
+  - Tcl/Tk, OpenSSL, SQLite, libffi, zlib, bzip2, XZ Utils, Zstandard and the
+    other libraries distributed with the Python runtime, each under its own
+    open-source license
+
+On Linux the Software uses the Python and Tcl/Tk already installed on the
+system; it does not include them.

@@ -1,0 +1,38 @@
+# Ping Monitor
+
+**Copyright © 2026 Shawn DuRee. All rights reserved.** Proprietary software. This repository holds only the official downloads and documentation. The source code is not public. Use is governed by [LICENSE.txt](LICENSE.txt).
+
+Ping Monitor checks printers, servers, routers, websites and other devices on a schedule (ping, TCP port or web check) and alerts you when one goes down: desktop notifications, email, Microsoft Teams, reminders and a weekly uptime report. It includes groups, dependencies, quiet hours, maintenance windows, network scanning, CSV import and an optional background service. It runs on Windows and Ubuntu/Debian Linux.
+
+## Download
+
+Get the latest version from **[Releases](../../releases)**:
+
+| File | What it is |
+|---|---|
+| `PingMonitor-<version>-x64.msi` | Windows installer (includes everything it needs). |
+| `ping-monitor_<version>_all.deb` | Ubuntu/Debian package. Install with `sudo apt install ./ping-monitor_<version>_all.deb` (uses the system's Python 3.10+ and python3-tk). |
+| `*.sha256` | SHA-256 checksums for verifying downloads. |
+
+Check a download: `Get-FileHash .\PingMonitor-<version>-x64.msi -Algorithm SHA256` on Windows, or `sha256sum ping-monitor_<version>_all.deb` on Linux, and compare with the `.sha256` file.
+
+Ping Monitor does not update itself. To upgrade, download the newer installer from Releases and run it: it replaces the old version and keeps your devices, settings and history. The Windows installer is not yet code-signed, so SmartScreen may warn. Choose **More info ▸ Run anyway** only if the checksum matches.
+
+## ⚠️ Important warnings
+
+- **Do not rely on Ping Monitor as your only safeguard for critical systems.** Alerts can be delayed or missed, for example when the computer running it is off, asleep or offline, when email or Teams delivery fails, during quiet hours or maintenance windows, or when a check itself is blocked by a firewall.
+- **Only monitor or scan devices, networks and services that you own or are authorized to monitor.** Network scanning without permission may be illegal or breach your provider's terms.
+- Frequent checks create network traffic and may trigger security alerts or rate limits on the monitored systems. Use sensible intervals.
+- The email password and Teams webhook you enter are saved in your settings. On Windows they are encrypted for your user account; on Linux they are only encoded and protected by the settings file being readable just by you. Use a dedicated mailbox or app password for alerts, and protect the computer and account that run Ping Monitor.
+
+## Disclaimer and limitation of liability
+
+THE SOFTWARE IS PROVIDED **"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND**, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, **IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE** FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES (SUCH AS DOWNTIME, MISSED OR LATE ALERTS, LOSS OF DATA, BUSINESS OR PROFITS), HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY, ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+You use the software at your own risk. Some jurisdictions do not allow certain exclusions, so some of the above may not apply to you. If this summary and [LICENSE.txt](LICENSE.txt) differ, LICENSE.txt governs.
+
+## Third-party software
+
+The Windows installer includes the Python runtime with Tcl/Tk and its other bundled libraries, each under its own open-source license (see THIRD-PARTY-NOTICES.txt, installed with the program). On Linux, the system's own Python and Tk are used.
