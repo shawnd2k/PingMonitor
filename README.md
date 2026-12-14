@@ -4,6 +4,16 @@
 
 Ping Monitor checks printers, servers, routers, websites and other devices on a schedule (ping, TCP port or web check) and alerts you when one goes down: desktop notifications, email, Microsoft Teams, reminders and a weekly uptime report. It includes groups, dependencies, quiet hours, maintenance windows, network scanning, CSV import and an optional background service. It runs on Windows and Ubuntu/Debian Linux.
 
+## Screenshots
+
+![Device dashboard with uptime, response times and a device down](screenshots/pm-main.png)
+*Devices grouped your way, with live status, uptime and response times. Outages raise a banner, a desktop alert, email and Teams.*
+
+![Device details with 24h/7d/30d/90d uptime and response-time chart](screenshots/pm-details.png)
+*Per-device uptime history, response-time chart and outage log, exportable to CSV.*
+
+<sub>Screenshots show fictional sample devices and simulated history in the 14-day trial.</sub>
+
 ## Download
 
 Get the latest version from **[Releases](../../releases)**:
