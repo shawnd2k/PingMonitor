@@ -2,7 +2,7 @@
 
 **Copyright © 2026 Shawn DuRee. All rights reserved.** Proprietary software. This repository holds only the official downloads and documentation. The source code is not public. Use is governed by [LICENSE.txt](LICENSE.txt).
 
-Ping Monitor checks printers, servers, routers, websites and other devices on a schedule (ping, TCP port or web check) and alerts you when one goes down: desktop notifications, email, Microsoft Teams, reminders and a weekly uptime report. It includes groups, dependencies, quiet hours, maintenance windows, network scanning, CSV import and an optional background service. It runs on Windows and Ubuntu/Debian Linux.
+Ping Monitor checks printers, servers, routers, websites and other devices on a schedule (ping, TCP port or web check) and alerts you when one goes down: desktop notifications, email, Microsoft Teams, text messages (SMS), reminders and a weekly uptime report. It includes groups, dependencies, quiet hours, maintenance windows, network scanning, CSV import an optional background service and a notification-area icon to control it. On Windows, everyone who signs in to the computer shares the same devices, settings and log. It runs on Windows and Ubuntu/Debian Linux.
 
 ## Screenshots
 
@@ -26,7 +26,7 @@ Get the latest version from **[Releases](../../releases)**:
 
 Check a download: `Get-FileHash .\PingMonitor-<version>-x64.msi -Algorithm SHA256` on Windows, or `sha256sum ping-monitor_<version>_all.deb` on Linux, and compare with the `.sha256` file.
 
-Ping Monitor does not update itself. To upgrade, download the newer installer from Releases and run it: it replaces the old version and keeps your devices, settings and history. The Windows installer is not yet code-signed, so SmartScreen may warn. Choose **More info ▸ Run anyway** only if the checksum matches.
+From version 2.2.0, Ping Monitor checks this page once a day. The Windows version can download and install the update for you; on Linux it links to the download. You can turn the check off in **Settings ▸ Updates**. To upgrade from 2.1.0 or earlier, download the newer installer from Releases and run it: it replaces the old version and keeps your devices, settings, history and license. The Windows installer is not yet code-signed, so SmartScreen may warn. Choose **More info ▸ Run anyway** only if the checksum matches.
 
 ## Buy a license
 
@@ -40,10 +40,10 @@ Each key is issued to one named customer and is used under the terms of [LICENSE
 
 ## ⚠️ Important warnings
 
-- **Do not rely on Ping Monitor as your only safeguard for critical systems.** Alerts can be delayed or missed, for example when the computer running it is off, asleep or offline, when email or Teams delivery fails, during quiet hours or maintenance windows, or when a check itself is blocked by a firewall.
+- **Do not rely on Ping Monitor as your only safeguard for critical systems.** Alerts can be delayed or missed, for example when the computer running it is off, asleep or offline, when email, Teams or text-message delivery fails, during quiet hours or maintenance windows, or when a check itself is blocked by a firewall.
 - **Only monitor or scan devices, networks and services that you own or are authorized to monitor.** Network scanning without permission may be illegal or breach your provider's terms.
 - Frequent checks create network traffic and may trigger security alerts or rate limits on the monitored systems. Use sensible intervals.
-- The email password and Teams webhook you enter are saved in your settings. On Windows they are encrypted for your user account; on Linux they are only encoded and protected by the settings file being readable just by you. Use a dedicated mailbox or app password for alerts, and protect the computer and account that run Ping Monitor.
+- The email password, Teams webhook and text-message API keys you enter are saved in your settings. On Windows they are encrypted for the computer, and everyone who can sign in to it can use Ping Monitor and change its settings; on Linux they are only encoded and protected by the settings file being readable just by you. Use a dedicated mailbox or app password for alerts, and protect the computer and accounts that run Ping Monitor.
 
 ## Disclaimer and limitation of liability
 
